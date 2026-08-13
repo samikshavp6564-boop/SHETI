@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #eef3ea;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1b3a1f;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  background: #2e7d32;
+  color: #fff;
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.language-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 0.95rem;
+}
+
+.language-selector label {
+  color: #e8f5e9;
+}
+
+.language-selector select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #a5d6a7;
+  background: #ffffff;
+  color: #1b3a1f;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.main {
+  flex: 1;
+  padding: 20px 16px 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #33503a;
+}
+
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 12px;
+  min-height: 56px;
+}
+
+.capture-btn {
+  font-size: 1.3rem;
+}
+
+.upload-btn {
+  font-size: 1.15rem;
+}
+
+.primary-btn {
+  background: #2e7d32;
+  color: #fff;
+}
+
+.primary-btn:active {
+  background: #256428;
+}
+
+.secondary-btn {
+  background: #f1f1f1;
+  color: #333;
+  border: 2px solid #ccc;
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.preview-img {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f4f6f4;
+  margin-bottom: 12px;
+}
+
+.loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+.spinner {
+  width: 56px;
+  height: 56px;
+  border: 6px solid #d7ead9;
+  border-top-color: #2e7d32;
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  background: #f7faf6;
+  border: 1px solid #dfe9dd;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  color: #1b5e20;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  color: #2e7d32;
+}
+
+.card h4 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+  color: #1b3a1f;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.disease-card {
+  background: #e8f5e9;
+  border-color: #a5d6a7;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.badge-high {
+  background: #c8e6c9;
+  color: #1b5e20;
+}
+
+.badge-medium {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-low {
+  background: #f8d7da;
+  color: #842029;
+}
+
+.sub-card {
+  background: #ffffff;
+  border: 1px solid #e2e8e0;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.cost {
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.steps {
+  white-space: pre-wrap;
+}
+
+.organic-card {
+  background: #fff8e1;
+  border-color: #ffe082;
+}
+
+.ingredients {
+  font-style: italic;
+}
+
+.tip-card {
+  background: #e3f2fd;
+  border-color: #90caf9;
+}
+
+.error {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.error-msg {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #b3261e;
+  font-weight: 600;
+}

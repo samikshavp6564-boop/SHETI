@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+groq
+python-dotenv
+pillow
+httpx>=0.25,<0.28
+pydantic
